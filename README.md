@@ -9,12 +9,15 @@ RGF Works lives right now.
 
 ## Where it points today
 
-    https://rgf-global-ventures-site.vercel.app/works
+    https://rgfworks.com
 
-## When rgfworks.com is bought
+rgfworks.com then forwards to the RGF Works page of the main site, `https://rgfglobalventures.com/works`.
+Pointed there on 2026-12-29, when the domains went live.
+
+## To move it again
 
 1. Open `index.html`.
-2. Replace `https://rgf-global-ventures-site.vercel.app/works` with `https://rgfworks.com` in all places it appears
+2. Replace `https://rgfworks.com` with the new address in all places it appears
    (the meta refresh, the canonical link, the script line and the fallback link).
 3. Commit and push to `main`. GitHub Pages republishes in about a minute.
 
